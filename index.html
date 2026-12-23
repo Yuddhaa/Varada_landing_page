@@ -1,694 +1,792 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Varada Spices</title>
+        <!-- Primary Metadata -->
+        <title>Varada Spices Pvt. Ltd. | Premium Whole Spices</title>
 
-    <link rel="icon" type="image/x-icon" href="assets/logo.jpeg">
-    <script src="https://cdn.tailwindcss.com"></script>
+        <meta
+            name="description"
+            content="Varada Spices Pvt. Ltd. is a processor and supplier of premium bulk whole spices, graded to your specifications. Based in Sirsi, Karnataka, India."
+        />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="canonical" href="https://varadaspices.com/" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <!-- Open Graph - WhatsApp, LinkedIn, Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="en_IN" />
+        <meta property="og:site_name" content="Varada Spices" />
 
-    <link rel="stylesheet" href="style.css">
-</head>
+        <meta property="og:title" content="Varada Spices Pvt. Ltd." />
 
-<body class="bg-[var(--clr-background)] text-[var(--clr-text)] font-[var(--font-body)]">
+        <meta
+            property="og:description"
+            content="Premium bulk whole spices, graded to your specifications. Supplying wholesalers, food manufacturers, exporters and retailers."
+        />
 
-    <!-- ========================= NAVBAR ========================= -->
+        <meta property="og:url" content="https://varadaspices.com/" />
 
-    <header
-        class="sticky top-0 z-50 border-b border-[var(--navbar-border)] bg-[image:var(--navbar-gradient)] backdrop-blur-[var(--navbar-blur)]">
+        <meta
+            property="og:image"
+            content="https://varadaspices.com/assets/logo.jpeg"
+        />
 
-        <div class="mx-auto flex h-[var(--navbar-height)] max-w-[var(--container)] items-center justify-between px-6">
+        <meta
+            property="og:image:secure_url"
+            content="https://varadaspices.com/assets/logo.jpeg"
+        />
 
-            <!-- Logo -->
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:alt" content="Varada Spices Company Logo" />
 
-            <a href="#" class="flex items-center gap-4">
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Varada Spices Pvt. Ltd." />
 
-                <img src="assets/logo.jpeg" alt="Varada Spices"
-                    class="h-14 w-14 rounded-full border border-white/15 object-cover">
+        <meta
+            name="twitter:description"
+            content="Premium bulk whole spices, graded to your specifications."
+        />
 
-                <div>
+        <meta
+            name="twitter:image"
+            content="https://varadaspices.com/assets/logo.jpeg"
+        />
 
-                    <h1 class="font-[var(--font-heading)] text-2xl tracking-[0.08em] text-[var(--navbar-text)]">
-                        VARADA SPICES
-                    </h1>
+        <meta name="twitter:image:alt" content="Varada Spices Company Logo" />
 
-                    <p class="text-sm uppercase tracking-[0.18em] text-white/70">
-                        Premium Whole Spices
-                    </p>
+        <!-- Favicon -->
+        <link rel="icon" type="image/jpeg" href="assets/logo.jpeg" />
+        <link rel="apple-touch-icon" href="assets/logo.jpeg" />
 
-                </div>
+        <!-- Tailwind CSS -->
+        <script src="https://cdn.tailwindcss.com"></script>
 
-            </a>
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-            <!-- Desktop Navigation -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+            rel="stylesheet"
+        />
 
-            <nav class="hidden items-center gap-10 md:flex">
+        <!-- Custom Styles -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
 
-                <a href="#about"
-                    class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]">
-                    About
+    <body
+        class="bg-[var(--clr-background)] text-[var(--clr-text)] font-[var(--font-body)]"
+    >
+        <!-- ========================= NAVBAR ========================= -->
+
+        <header
+            class="sticky top-0 z-50 border-b border-[var(--navbar-border)] bg-[image:var(--navbar-gradient)] backdrop-blur-[var(--navbar-blur)]"
+        >
+            <div
+                class="mx-auto flex h-[var(--navbar-height)] max-w-[var(--container)] items-center justify-between px-6"
+            >
+                <!-- Logo -->
+
+                <a href="#" class="flex items-center gap-4">
+                    <img
+                        src="assets/logo.jpeg"
+                        alt="Varada Spices"
+                        class="h-14 w-14 rounded-full border border-white/15 object-cover"
+                    />
+
+                    <div>
+                        <h1
+                            class="font-[var(--font-heading)] text-2xl tracking-[0.08em] text-[var(--navbar-text)]"
+                        >
+                            VARADA SPICES
+                        </h1>
+
+                        <p
+                            class="text-sm uppercase tracking-[0.18em] text-white/70"
+                        >
+                            Premium Whole Spices
+                        </p>
+                    </div>
                 </a>
 
-                <a href="#products"
-                    class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]">
-                    Products
-                </a>
+                <!-- Desktop Navigation -->
 
-                <a href="#contact"
-                    class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]">
-                    Contact
-                </a>
+                <nav class="hidden items-center gap-10 md:flex">
+                    <a
+                        href="#about"
+                        class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]"
+                    >
+                        About
+                    </a>
 
-                <a href="#contact"
-                    class="rounded-full bg-[var(--clr-accent)] px-7 py-3 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition hover:scale-105 hover:shadow-[var(--shadow-card)]">
-                    Get Quote
-                </a>
+                    <a
+                        href="#products"
+                        class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]"
+                    >
+                        Products
+                    </a>
 
-            </nav>
+                    <a
+                        href="#contact"
+                        class="text-base font-medium tracking-wide text-[var(--navbar-text)] transition hover:text-[var(--navbar-hover)]"
+                    >
+                        Contact
+                    </a>
 
-            <!-- Mobile Hamburger -->
+                    <a
+                        href="#contact"
+                        class="rounded-full bg-[var(--clr-accent)] px-7 py-3 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition hover:scale-105 hover:shadow-[var(--shadow-card)]"
+                    >
+                        Get Quote
+                    </a>
+                </nav>
 
-            <button id="menu-btn" class="flex h-12 w-12 items-center justify-center rounded-lg text-white md:hidden">
+                <!-- Mobile Hamburger -->
 
-                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
+                <button
+                    id="menu-btn"
+                    class="flex h-12 w-12 items-center justify-center rounded-lg text-white md:hidden"
+                >
+                    <svg
+                        id="menu-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-8 w-8"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        stroke-width="2"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M4 6h16M4 12h16M4 18h16"
+                        />
+                    </svg>
+                </button>
+            </div>
 
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            <!-- Mobile Menu -->
 
-                </svg>
+            <div
+                id="mobile-menu"
+                class="max-h-0 overflow-hidden border-t border-white/10 bg-[var(--clr-primary)] transition-all duration-300 md:hidden"
+            >
+                <nav class="flex flex-col px-6 py-6">
+                    <a
+                        href="#about"
+                        class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]"
+                    >
+                        About
+                    </a>
 
-            </button>
+                    <a
+                        href="#products"
+                        class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]"
+                    >
+                        Products
+                    </a>
 
-        </div>
+                    <a
+                        href="#contact"
+                        class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]"
+                    >
+                        Contact
+                    </a>
 
-        <!-- Mobile Menu -->
+                    <a
+                        href="#contact"
+                        class="mobile-link mt-5 rounded-full bg-[var(--clr-accent)] px-6 py-4 text-center font-semibold text-[var(--clr-primary)]"
+                    >
+                        Get Quote
+                    </a>
+                </nav>
+            </div>
+        </header>
 
-        <div id="mobile-menu"
-            class="max-h-0 overflow-hidden border-t border-white/10 bg-[var(--clr-primary)] transition-all duration-300 md:hidden">
+        <!-- ========================= HERO ========================= -->
 
-            <nav class="flex flex-col px-6 py-6">
+        <section
+            class="mx-auto grid max-w-[var(--container)] gap-16 px-6 py-12 lg:grid-cols-2 lg:items-center"
+        >
+            <!-- Left Content -->
 
-                <a href="#about"
-                    class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]">
-                    About
-                </a>
+            <div class="w-full lg:max-w-xl">
+                <!-- Eyebrow -->
 
-                <a href="#products"
-                    class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]">
-                    Products
-                </a>
-
-                <a href="#contact"
-                    class="mobile-link py-3 text-lg text-[var(--navbar-text)] hover:text-[var(--navbar-hover)]">
-                    Contact
-                </a>
-
-                <a href="#contact"
-                    class="mobile-link mt-5 rounded-full bg-[var(--clr-accent)] px-6 py-4 text-center font-semibold text-[var(--clr-primary)]">
-
-                    Get Quote
-
-                </a>
-
-            </nav>
-
-        </div>
-
-    </header>
-
-    <!-- ========================= HERO ========================= -->
-
-
-    <section class="mx-auto grid max-w-[var(--container)] gap-16 px-6 py-12 lg:grid-cols-2 lg:items-center">
-
-        <!-- Left Content -->
-
-        <div class="w-full lg:max-w-xl">
-
-            <!-- Eyebrow -->
-
-            <span
-                class="inline-block rounded-full bg-[var(--clr-surface)] px-4 py-2 text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)] shadow-[var(--shadow-sm)]">
-
-                VARADA SPICES PVT. LTD.
-
-            </span>
-
-            <!-- Heading -->
-
-            <h2
-                class="mt-8 font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)] lg:text-6xl">
-
-                Bulk Whole Spices
-
-                <br>
-
-                <span class="text-[var(--clr-secondary)]">
-                    Graded to Your Specifications.
+                <span
+                    class="inline-block rounded-full bg-[var(--clr-surface)] px-4 py-2 text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)] shadow-[var(--shadow-sm)]"
+                >
+                    VARADA SPICES PVT. LTD.
                 </span>
 
-            </h2>
+                <!-- Heading -->
 
-            <!-- Description -->
+                <h2
+                    class="mt-8 font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)] lg:text-6xl"
+                >
+                    Bulk Whole Spices
 
-            <p class="mt-8 text-lg leading-8 text-[var(--clr-text-light)]">
-
-                Varada Spices Pvt. Ltd. processes and supplies premium-quality
-                whole spices in bulk to wholesalers, food manufacturers,
-                exporters and retailers. Every order is graded and prepared to
-                match your quality standards, specifications and business
-                requirements.
-
-            </p>
-
-            <!-- Product List -->
-
-            <p class="mt-8 text-base font-medium leading-8 text-[var(--clr-primary)]">
-
-                Black Pepper • White Pepper • Cardamom • Clove • Nutmeg
-
-                <br>
-
-                Mace • Dry Ginger • Cassia • Cinnamon
-
-            </p>
-
-            <!-- Trust Row -->
-
-            <div class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
-
-                <div class="flex items-center gap-2">
-
-                    <span class="text-lg text-[var(--clr-success)]">✓</span>
-
-                    <span class="text-sm font-medium text-[var(--clr-text)]">
-                        Premium Quality
-                    </span>
-
-                </div>
-
-                <div class="flex items-center gap-2">
-
-                    <span class="text-lg text-[var(--clr-success)]">✓</span>
-
-                    <span class="text-sm font-medium text-[var(--clr-text)]">
-                        Multiple Grades
-                    </span>
-
-                </div>
-
-                <div class="flex items-center gap-2">
-
-                    <span class="text-lg text-[var(--clr-success)]">✓</span>
-
-                    <span class="text-sm font-medium text-[var(--clr-text)]">
-                        Bulk Supply
-                    </span>
-
-                </div>
-
-                <div class="flex items-center gap-2">
-
-                    <span class="text-lg text-[var(--clr-success)]">✓</span>
-
-                    <span class="text-sm font-medium text-[var(--clr-text)]">
-                        Reliable Delivery
-                    </span>
-
-                </div>
-
-            </div>
-
-            <!-- Buttons -->
-
-            <div class="mt-12 flex flex-wrap gap-4">
-
-                <a href="#contact"
-                    class="rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:border-[var(--clr-secondary)] hover:-translate-y-1 hover:shadow-[var(--shadow-card)]">
-
-                    Get Quote
-
-                </a>
-
-                <a href="#products"
-                    class="rounded-full border border-[var(--clr-divider)] bg-white px-8 py-4 text-base font-semibold text-[var(--clr-primary)] transition duration-300 hover:border-[var(--clr-secondary)] hover:-translate-y-1 hover:text-[var(--clr-secondary)]">
-
-                    View Products
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <!-- Hero Image -->
-
-        <div class="relative">
-
-            <img src="assets/hero-image.png" alt="Premium whole spices"
-                class="w-full rounded-[var(--radius-xl)] object-cover shadow-[var(--shadow-lg)] aspect-[4/5]">
-
-        </div>
-
-    </section>
-
-
-    <!-- ========================= ABOUT ========================= -->
-
-    <section id="about" class="mx-auto max-w-[var(--container)] px-6 py-24">
-
-        <!-- Section Label -->
-
-        <p class="mb-12 text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]">
-
-            ABOUT VARADA SPICES
-
-        </p>
-
-        <!-- Main Layout -->
-
-        <div class="grid items-start gap-16 lg:grid-cols-[1fr_540px]">
-
-            <!-- Left Column -->
-
-            <div>
-
-                <h2 class="font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)]">
-
-                    A Reliable Partner
-
-                    <br>
+                    <br />
 
                     <span class="text-[var(--clr-secondary)]">
-                        for Bulk Spice Supply.
+                        Graded to Your Specifications.
                     </span>
-
                 </h2>
 
-                <p class="mt-10 text-lg leading-8 text-[var(--clr-text-light)]">
-
-                    We believe good business is built on trust,
-                    consistency and clear communication.
-                    We process and supply whole spices in bulk,
-                    working with wholesalers, food manufacturers,
-                    exporters and retailers who expect reliable
-                    quality and dependable service.
-
-                </p>
+                <!-- Description -->
 
                 <p class="mt-8 text-lg leading-8 text-[var(--clr-text-light)]">
-
-                    Every business has different requirements,
-                    whether it's product grade, packaging or quantity.
-                    We work to understand those requirements and
-                    supply products that match our customers'
-                    specifications rather than expecting them
-                    to adapt to ours.
-
+                    Varada Spices Pvt. Ltd. processes and supplies
+                    premium-quality whole spices in bulk to wholesalers, food
+                    manufacturers, exporters and retailers. Every order is
+                    graded and prepared to match your quality standards,
+                    specifications and business requirements.
                 </p>
 
-                <!-- Features -->
+                <!-- Product List -->
 
-                <div class="mt-12 space-y-5">
+                <p
+                    class="mt-8 text-base font-medium leading-8 text-[var(--clr-primary)]"
+                >
+                    Black Pepper • White Pepper • Cardamom • Clove • Nutmeg
 
-                    <div class="flex items-center gap-3">
-                        <span class="text-xl text-[var(--clr-success)]">✓</span>
-                        <span class="font-medium">Bulk Wholesale Supply</span>
+                    <br />
+
+                    Mace • Dry Ginger • Cassia • Cinnamon
+                </p>
+
+                <!-- Trust Row -->
+
+                <div class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg text-[var(--clr-success)]">✓</span>
+
+                        <span
+                            class="text-sm font-medium text-[var(--clr-text)]"
+                        >
+                            Premium Quality
+                        </span>
                     </div>
 
-                    <div class="flex items-center gap-3">
-                        <span class="text-xl text-[var(--clr-success)]">✓</span>
-                        <span class="font-medium">Multiple Grades</span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg text-[var(--clr-success)]">✓</span>
+
+                        <span
+                            class="text-sm font-medium text-[var(--clr-text)]"
+                        >
+                            Multiple Grades
+                        </span>
                     </div>
 
-                    <div class="flex items-center gap-3">
-                        <span class="text-xl text-[var(--clr-success)]">✓</span>
-                        <span class="font-medium">Flexible Packaging</span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg text-[var(--clr-success)]">✓</span>
+
+                        <span
+                            class="text-sm font-medium text-[var(--clr-text)]"
+                        >
+                            Bulk Supply
+                        </span>
                     </div>
 
-                    <div class="flex items-center gap-3">
-                        <span class="text-xl text-[var(--clr-success)]">✓</span>
-                        <span class="font-medium">Transparent Business Practices</span>
-                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg text-[var(--clr-success)]">✓</span>
 
+                        <span
+                            class="text-sm font-medium text-[var(--clr-text)]"
+                        >
+                            Reliable Delivery
+                        </span>
+                    </div>
                 </div>
 
+                <!-- Buttons -->
+
+                <div class="mt-12 flex flex-wrap gap-4">
+                    <a
+                        href="#contact"
+                        class="rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:border-[var(--clr-secondary)] hover:-translate-y-1 hover:shadow-[var(--shadow-card)]"
+                    >
+                        Get Quote
+                    </a>
+
+                    <a
+                        href="#products"
+                        class="rounded-full border border-[var(--clr-divider)] bg-white px-8 py-4 text-base font-semibold text-[var(--clr-primary)] transition duration-300 hover:border-[var(--clr-secondary)] hover:-translate-y-1 hover:text-[var(--clr-secondary)]"
+                    >
+                        View Products
+                    </a>
+                </div>
             </div>
 
-            <!-- Right Column -->
+            <!-- Hero Image -->
 
-            <div>
-
-                <img src="assets/about-image.png" alt="Varada Spices Facility"
-                    class="w-full rounded-[var(--radius-xl)] shadow-[var(--shadow-lg)]">
-
+            <div class="relative">
+                <img
+                    src="assets/hero-image.png"
+                    alt="Premium whole spices"
+                    class="w-full rounded-[var(--radius-xl)] object-cover shadow-[var(--shadow-lg)] aspect-[4/5]"
+                />
             </div>
+        </section>
 
-        </div>
+        <!-- ========================= ABOUT ========================= -->
 
-    </section>
+        <section id="about" class="mx-auto max-w-[var(--container)] px-6 py-24">
+            <!-- Section Label -->
 
-    <!-- ========================= PRODUCTS ========================= -->
-
-    <section id="products" class="mx-auto max-w-[var(--container)] px-6 py-24">
-
-        <!-- Section Heading -->
-
-        <div class="max-w-3xl">
-
-            <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]">
-                OUR PRODUCT RANGE
+            <p
+                class="mb-12 text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]"
+            >
+                ABOUT VARADA SPICES
             </p>
 
-            <h2
-                class="mt-4 font-[var(--font-heading)] text-4xl leading-[1.08] tracking-tight text-[var(--clr-primary)] lg:text-5xl">
+            <!-- Main Layout -->
 
-                Premium Whole Spices
+            <div class="grid items-start gap-16 lg:grid-cols-[1fr_540px]">
+                <!-- Left Column -->
 
-                <br>
+                <div>
+                    <h2
+                        class="font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)]"
+                    >
+                        A Reliable Partner
 
-                <span class="text-[var(--clr-secondary)]">
-                    Available in Multiple Grades & Specifications
-                </span>
+                        <br />
 
-            </h2>
+                        <span class="text-[var(--clr-secondary)]">
+                            for Bulk Spice Supply.
+                        </span>
+                    </h2>
 
-            <p class="mt-8 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]">
+                    <p
+                        class="mt-10 text-lg leading-8 text-[var(--clr-text-light)]"
+                    >
+                        We believe good business is built on trust, consistency
+                        and clear communication. We process and supply whole
+                        spices in bulk, working with wholesalers, food
+                        manufacturers, exporters and retailers who expect
+                        reliable quality and dependable service.
+                    </p>
 
-                We supply carefully selected whole spices to wholesalers,
-                food manufacturers, exporters and retailers, offering
-                multiple grades and specifications to suit your business
-                requirements.
+                    <p
+                        class="mt-8 text-lg leading-8 text-[var(--clr-text-light)]"
+                    >
+                        Every business has different requirements, whether it's
+                        product grade, packaging or quantity. We work to
+                        understand those requirements and supply products that
+                        match our customers' specifications rather than
+                        expecting them to adapt to ours.
+                    </p>
 
-            </p>
+                    <!-- Features -->
 
-        </div>
+                    <div class="mt-12 space-y-5">
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl text-[var(--clr-success)]"
+                                >✓</span
+                            >
+                            <span class="font-medium"
+                                >Bulk Wholesale Supply</span
+                            >
+                        </div>
 
-        <!-- Products Grid -->
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl text-[var(--clr-success)]"
+                                >✓</span
+                            >
+                            <span class="font-medium">Multiple Grades</span>
+                        </div>
 
-        <div class="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4">
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl text-[var(--clr-success)]"
+                                >✓</span
+                            >
+                            <span class="font-medium">Flexible Packaging</span>
+                        </div>
 
-            <!-- Product Card -->
+                        <div class="flex items-center gap-3">
+                            <span class="text-xl text-[var(--clr-success)]"
+                                >✓</span
+                            >
+                            <span class="font-medium"
+                                >Transparent Business Practices</span
+                            >
+                        </div>
+                    </div>
+                </div>
 
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/black-pepper.png" alt="Black Pepper"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Black Pepper
-                    </h3>
+                <!-- Right Column -->
+
+                <div>
+                    <img
+                        src="assets/about-image.png"
+                        alt="Varada Spices Facility"
+                        class="w-full rounded-[var(--radius-xl)] shadow-[var(--shadow-lg)]"
+                    />
                 </div>
             </div>
+        </section>
 
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/white-pepper.png" alt="White Pepper"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        White Pepper
-                    </h3>
-                </div>
-            </div>
+        <!-- ========================= PRODUCTS ========================= -->
 
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/clove.png" alt="Clove"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Clove
-                    </h3>
-                </div>
-            </div>
+        <section
+            id="products"
+            class="mx-auto max-w-[var(--container)] px-6 py-24"
+        >
+            <!-- Section Heading -->
 
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/cardamom.png" alt="Cardamom"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Cardamom
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/cinnamon.png" alt="Cinnamon"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Cinnamon
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/cassia.png" alt="Cassia"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Cassia
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/nutmeg.png" alt="Nutmeg"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Nutmeg
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/mace.png" alt="Mace"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Mace
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/dry-ginger.png" alt="Dry Ginger"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Dry Ginger
-                    </h3>
-                </div>
-            </div>
-
-            <div
-                class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]">
-                <img src="assets/spices/bird-eyed-chilli.png" alt="Bird Eyed Chilli"
-                    class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105">
-                <div class="p-4 md:p-5 text-center">
-                    <h3
-                        class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]">
-                        Bird Eye Chilli
-                    </h3>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Bottom CTA -->
-
-        <div
-            class="mt-20 rounded-[var(--radius-xl)] bg-[var(--clr-surface)] px-8 py-12 text-center shadow-[var(--shadow-card)]">
-
-            <h3 class="font-[var(--font-heading)] text-3xl text-[var(--clr-primary)]">
-
-                Can't find the specification or product you need?
-
-            </h3>
-
-            <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]">
-
-                We source and grade products according to your quality,
-                packaging and business requirements.
-
-            </p>
-
-            <a href="#contact"
-                class="mt-8 inline-flex rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-card)]">
-
-                Request a Quote
-
-            </a>
-
-        </div>
-
-    </section>
-
-    <!-- ========================= CONTACT ========================= -->
-
-    <section id="contact" class="border-t border-[var(--clr-border)] bg-[var(--clr-surface-alt)] py-24">
-
-        <div class="mx-auto grid max-w-[var(--container)] gap-16 px-6 lg:grid-cols-[1.2fr_0.8fr]">
-
-            <!-- Left -->
-
-            <div>
-
-                <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]">
-
-                    GET IN TOUCH
-
+            <div class="max-w-3xl">
+                <p
+                    class="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]"
+                >
+                    OUR PRODUCT RANGE
                 </p>
 
                 <h2
-                    class="mt-4 font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)]">
+                    class="mt-4 font-[var(--font-heading)] text-4xl leading-[1.08] tracking-tight text-[var(--clr-primary)] lg:text-5xl"
+                >
+                    Premium Whole Spices
 
-                    Let's Discuss Your
-
-                    <br>
+                    <br />
 
                     <span class="text-[var(--clr-secondary)]">
-
-                        Requirements.
-
+                        Available in Multiple Grades & Specifications
                     </span>
-
                 </h2>
 
-                <p class="mt-8 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]">
-
-                    Whether you need bulk whole spices, specific grades,
-                    customized packaging or regular supply, we'd be happy
-                    to discuss your requirements and provide a suitable
-                    quotation.
-
+                <p
+                    class="mt-8 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]"
+                >
+                    We supply carefully selected whole spices to wholesalers,
+                    food manufacturers, exporters and retailers, offering
+                    multiple grades and specifications to suit your business
+                    requirements.
                 </p>
-
-                <a href="mailto:varadaspices@gmail.com"
-                    class="mt-10 inline-flex rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-card)]">
-
-                    Request a Quote
-
-                </a>
-
             </div>
 
-            <!-- Right -->
+            <!-- Products Grid -->
 
-            <div class="rounded-[var(--radius-xl)] bg-white p-10 shadow-[var(--shadow-card)]">
+            <div
+                class="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4"
+            >
+                <!-- Product Card -->
 
-                <div class="space-y-8">
-
-                    <div>
-
-                        <h3 class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]">
-
-                            Email
-
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/black-pepper.png"
+                        alt="Black Pepper"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Black Pepper
                         </h3>
-
-                        <p class="mt-2 text-lg text-[var(--clr-primary)]">
-
-                            varadaspices@gmail.com
-
-                        </p>
-
                     </div>
-
-                    <div>
-
-                        <h3 class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]">
-
-                            Phone
-
-                        </h3>
-
-                        <p class="mt-2 text-lg text-[var(--clr-primary)]">
-
-                            +91 82960 96736
-
-                        </p>
-
-                    </div>
-
-                    <div>
-
-                        <h3 class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]">
-
-                            Location
-
-                        </h3>
-
-                        <p class="mt-2 text-lg text-[var(--clr-primary)]">
-
-                            Sirsi, Karnataka, India
-
-                        </p>
-
-                    </div>
-
-                    <div>
-
-                        <h3 class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]">
-
-                            Business Hours
-
-                        </h3>
-
-                        <p class="mt-2 text-lg text-[var(--clr-primary)]">
-
-                            Monday – Saturday
-
-                            <br>
-
-                            9:00 AM – 7:00 PM IST
-
-                        </p>
-
-                    </div>
-
                 </div>
 
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/white-pepper.png"
+                        alt="White Pepper"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            White Pepper
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/clove.png"
+                        alt="Clove"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Clove
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/cardamom.png"
+                        alt="Cardamom"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Cardamom
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/cinnamon.png"
+                        alt="Cinnamon"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Cinnamon
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/cassia.png"
+                        alt="Cassia"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Cassia
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/nutmeg.png"
+                        alt="Nutmeg"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Nutmeg
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/mace.png"
+                        alt="Mace"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Mace
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/dry-ginger.png"
+                        alt="Dry Ginger"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Dry Ginger
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    class="group cursor-pointer overflow-hidden rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-card)] transition duration-300 hover:-translate-y-2 hover:shadow-[var(--shadow-lg)]"
+                >
+                    <img
+                        src="assets/spices/bird-eyed-chilli.png"
+                        alt="Bird Eyed Chilli"
+                        class="aspect-[6/5] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div class="p-4 md:p-5 text-center">
+                        <h3
+                            class="font-[var(--font-heading)] text-lg md:text-xl transition group-hover:text-[var(--clr-secondary)]"
+                        >
+                            Bird Eye Chilli
+                        </h3>
+                    </div>
+                </div>
             </div>
 
-        </div>
+            <!-- Bottom CTA -->
 
-    </section>
+            <div
+                class="mt-20 rounded-[var(--radius-xl)] bg-[var(--clr-surface)] px-8 py-12 text-center shadow-[var(--shadow-card)]"
+            >
+                <h3
+                    class="font-[var(--font-heading)] text-3xl text-[var(--clr-primary)]"
+                >
+                    Can't find the specification or product you need?
+                </h3>
 
-    <!-- ========================= FOOTER ========================= -->
+                <p
+                    class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]"
+                >
+                    We source and grade products according to your quality,
+                    packaging and business requirements.
+                </p>
 
-    <footer class="py-8 text-center text-sm text-[var(--clr-text-light)]">
+                <a
+                    href="#contact"
+                    class="mt-8 inline-flex rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-card)]"
+                >
+                    Request a Quote
+                </a>
+            </div>
+        </section>
 
-        © 2026 Varada Spices Pvt. Ltd.
+        <!-- ========================= CONTACT ========================= -->
 
-    </footer>
+        <section
+            id="contact"
+            class="border-t border-[var(--clr-border)] bg-[var(--clr-surface-alt)] py-24"
+        >
+            <div
+                class="mx-auto grid max-w-[var(--container)] gap-16 px-6 lg:grid-cols-[1.2fr_0.8fr]"
+            >
+                <!-- Left -->
 
-    <script src="script.js"></script>
+                <div>
+                    <p
+                        class="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--clr-secondary)]"
+                    >
+                        GET IN TOUCH
+                    </p>
 
-</body>
+                    <h2
+                        class="mt-4 font-[var(--font-heading)] text-5xl leading-[1.08] tracking-tight text-[var(--clr-primary)]"
+                    >
+                        Let's Discuss Your
 
+                        <br />
+
+                        <span class="text-[var(--clr-secondary)]">
+                            Requirements.
+                        </span>
+                    </h2>
+
+                    <p
+                        class="mt-8 max-w-2xl text-lg leading-8 text-[var(--clr-text-light)]"
+                    >
+                        Whether you need bulk whole spices, specific grades,
+                        customized packaging or regular supply, we'd be happy to
+                        discuss your requirements and provide a suitable
+                        quotation.
+                    </p>
+
+                    <a
+                        href="mailto:varadaspices@gmail.com"
+                        class="mt-10 inline-flex rounded-full bg-[var(--clr-accent)] px-8 py-4 text-base font-semibold text-[var(--clr-primary)] shadow-[var(--shadow-sm)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-card)]"
+                    >
+                        Request a Quote
+                    </a>
+                </div>
+
+                <!-- Right -->
+
+                <div
+                    class="rounded-[var(--radius-xl)] bg-white p-10 shadow-[var(--shadow-card)]"
+                >
+                    <div class="space-y-8">
+                        <div>
+                            <h3
+                                class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]"
+                            >
+                                Email
+                            </h3>
+
+                            <p class="mt-2 text-lg text-[var(--clr-primary)]">
+                                varadaspices@gmail.com
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3
+                                class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]"
+                            >
+                                Phone
+                            </h3>
+
+                            <p class="mt-2 text-lg text-[var(--clr-primary)]">
+                                +91 82960 96736
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3
+                                class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]"
+                            >
+                                Location
+                            </h3>
+
+                            <p class="mt-2 text-lg text-[var(--clr-primary)]">
+                                Sirsi, Karnataka, India
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3
+                                class="text-sm font-semibold uppercase tracking-wide text-[var(--clr-secondary)]"
+                            >
+                                Business Hours
+                            </h3>
+
+                            <p class="mt-2 text-lg text-[var(--clr-primary)]">
+                                Monday – Saturday
+
+                                <br />
+
+                                9:00 AM – 7:00 PM IST
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================= FOOTER ========================= -->
+
+        <footer class="py-8 text-center text-sm text-[var(--clr-text-light)]">
+            © 2026 Varada Spices Pvt. Ltd.
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
 </html>
